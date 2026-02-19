@@ -1,6 +1,6 @@
-# La Terraza - Frontend MVP (React)
+# La Terraza - Frontend (React)
 
-Frontend rápido para consumir la API de reservas del bootcamp.
+Frontend para consumir la API de reservas del bootcamp.
 
 ## Requisitos
 
